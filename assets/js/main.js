@@ -109,7 +109,13 @@
   // ---------- Écrans tactiles : la capture défile avec la page ----------
   const touch = window.matchMedia('(hover: none)').matches && !reduce;
   if (touch) root.classList.add('touch');
-  const shots = [...document.querySelectorAll('.frame, .work__shot')];
+  const shots = [...document.querySelectorAll('.frame, .w3__item')];
+
+  // ---------- Réalisations : le mur, les colonnes glissent à des vitesses différentes ----------
+  const w3Cols = document.querySelector('.w3__cols');
+  const w3ColEls = [...document.querySelectorAll('.w3__col')].map((el) => ({ el, speed: parseFloat(el.dataset.speed) || 0 }));
+  const w3Wide = window.matchMedia('(min-width: 981px)');
+
 
   // ---------- Une seule boucle d'animation ----------
   let drift = 0;
@@ -148,6 +154,14 @@
         const r = s.getBoundingClientRect();
         const pr = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
         s.style.setProperty('--p', pr.toFixed(3));
+      }
+    }
+
+    if (w3Cols && w3Wide.matches) {
+      const r = w3Cols.getBoundingClientRect();
+      if (r.bottom > -200 && r.top < vh + 200) {
+        const k = (r.top + r.height / 2 - vh / 2) / vh;
+        for (const c of w3ColEls) c.el.style.setProperty('--wy', `${(k * c.speed * 600).toFixed(1)}px`);
       }
     }
 
