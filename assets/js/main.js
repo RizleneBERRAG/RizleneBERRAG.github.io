@@ -109,7 +109,7 @@
   // ---------- Écrans tactiles : la capture défile avec la page ----------
   const touch = window.matchMedia('(hover: none)').matches && !reduce;
   if (touch) root.classList.add('touch');
-  const shots = [...document.querySelectorAll('.frame')];
+  const shots = [...document.querySelectorAll('.frame, .work__shot')];
 
   // ---------- Une seule boucle d'animation ----------
   let drift = 0;
@@ -163,6 +163,40 @@
     requestAnimationFrame(frame);
   };
   if (!reduce) requestAnimationFrame(frame);
+
+  // ---------- Visionneuse : la page d'accueil d'un projet en entier ----------
+  const viewer = document.querySelector('.viewer');
+  if (viewer && typeof viewer.showModal === 'function') {
+    const vName = viewer.querySelector('[data-v-name]');
+    const vMeta = viewer.querySelector('[data-v-meta]');
+    const vUrl = viewer.querySelector('[data-v-url]');
+    const vPage = viewer.querySelector('[data-v-page]');
+    const vMobile = viewer.querySelector('[data-v-mobile]');
+    const vDesk = viewer.querySelector('.viewer__desk');
+    let opener = null;
+    document.querySelectorAll('[data-view]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = btn.dataset;
+        opener = btn;
+        vName.textContent = d.name;
+        vMeta.textContent = d.meta;
+        vPage.src = d.page;
+        vPage.alt = `Page d'accueil du site ${d.name} sur ordinateur`;
+        vMobile.src = d.mobile;
+        vMobile.alt = `Page d'accueil du site ${d.name} sur téléphone`;
+        vUrl.hidden = !d.url;
+        if (d.url) vUrl.href = d.url;
+        vDesk.scrollTop = 0;
+        vDesk.parentElement.scrollTop = 0;
+        cur.ts = 0;
+        viewer.showModal();
+        vDesk.focus({ preventScroll: true });
+      });
+    });
+    viewer.querySelector('[data-v-close]').addEventListener('click', () => viewer.close());
+    viewer.addEventListener('click', (e) => { if (e.target === viewer) viewer.close(); });
+    viewer.addEventListener('close', () => { if (opener) opener.focus({ preventScroll: true }); });
+  }
 
   // ---------- Bouton « Copier l'adresse » ----------
   document.querySelectorAll('[data-copy]').forEach((btn) => {
