@@ -12,13 +12,15 @@
 <meta property="og:title" content="Rizlene Berrag | Développeuse full-stack, data et IA">
 <meta property="og:description" content="Sites et applications en Laravel, projets data et IA avec Python et Spark. Disponible dès novembre 2027 à Genève et dans le canton de Vaud.">
 <meta property="og:url" content="https://rizleneberrag.github.io/">
-<meta property="og:image" content="https://rizleneberrag.github.io/assets/img/temple-des-fees-hero.webp">
-<meta name="theme-color" content="#F5F0E8">
+<meta property="og:image" content="https://rizleneberrag.github.io/assets/img/galerie/partage.jpg">
+<meta name="theme-color" content="#f4f0e8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&family=Inter:wght@200..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/galerie/h1.webp" imagesrcset="assets/img/galerie/h1-s.webp 900w, assets/img/galerie/h1.webp 2240w" imagesizes="100vw" media="(min-width: 1101px), (min-width: 761px) and (orientation: landscape)">
+<link rel="preload" as="image" href="assets/img/galerie/h1m.webp" media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -33,380 +35,277 @@
 }
 </script>
 </head>
-<body>
-<a class="skip" href="#projets-data">Aller aux projets</a>
-<div class="progress" aria-hidden="true"><span></span></div>
+<body id="haut">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="veil" aria-hidden="true"><span class="veil-logo">rizlene <b>berrag</b></span></div>
 
-<header class="nav" id="haut">
-  <div class="nav__in">
-    <a class="brand" href="#haut" aria-label="Retour en haut de la page">
-      <span class="brand__mark" aria-hidden="true">r<em>b</em></span>
-      <span class="brand__name">Rizlene Berrag</span>
-    </a>
-    <nav class="nav__links" aria-label="Sections">
-      <a href="#projets-data">Data et IA</a>
-      <a href="#projets-web">Sites</a>
-      <a href="#a-propos">À propos</a>
-      <a href="#parcours">Parcours</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn--small" href="assets/doc/CV_Rizlene_Berrag.pdf" download>Mon CV</a>
-  </div>
+<header class="top">
+  <nav class="nav-l" aria-label="Réalisations">
+    <a href="#realisations">Réalisations</a>
+    <a href="#data">Data et IA</a>
+    <a href="#parcours">Parcours</a>
+  </nav>
+  <a class="logo" href="#haut" aria-label="Rizlene Berrag, retour en haut de la page">rizlene <b>berrag</b></a>
+  <nav class="nav-r" aria-label="Me connaître">
+    <a href="#a-propos">À propos</a>
+    <a href="#contact">Contact</a>
+    <a href="assets/doc/CV_Rizlene_Berrag.pdf" download>Mon CV</a>
+  </nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span><i></i></button>
 </header>
+<div class="menu" id="menu">
+  <nav aria-label="Menu"><a href="#realisations"><span>01</span>Réalisations</a><a href="#data"><span>02</span>Data et IA</a><a href="#a-propos"><span>03</span>À propos</a><a href="#parcours"><span>04</span>Parcours</a><a href="#contact"><span>05</span>Contact</a><a href="assets/doc/CV_Rizlene_Berrag.pdf" download><span>06</span>Mon CV</a></nav>
+  <p>Disponible en novembre 2027<br>Genève et canton de Vaud</p>
+</div>
 
-<main>
+<main id="contenu">
   <section class="hero" aria-label="Présentation">
-
-    <div class="hv hv--3">
-      <div class="floats" aria-hidden="true" data-floats>
-        <figure class="fl fl--d" style="left:0;top:3%" data-depth="0.9"><span style="--r:-6deg;--d:0s"><img src="assets/img/temple-des-fees-hero.webp" width="720" height="450" alt=""></span></figure>
-        <figure class="fl fl--m" style="left:1%;top:37%" data-depth="0.5"><span style="--r:5deg;--d:-2s"><img src="assets/img/climhero-hero-mobile.webp" width="400" height="866" alt=""></span></figure>
-        <figure class="fl fl--d" style="left:7%;bottom:3%" data-depth="0.7"><span style="--r:3deg;--d:-4s"><img src="assets/img/wagyu-hero.webp" width="720" height="450" alt=""></span></figure>
-        <figure class="fl fl--d" style="right:0;top:5%" data-depth="0.8"><span style="--r:5deg;--d:-1s"><img src="assets/img/diamant-sauvage-hero.webp" width="720" height="450" alt=""></span></figure>
-        <figure class="fl fl--m" style="right:1%;top:35%" data-depth="0.45"><span style="--r:-5deg;--d:-3s"><img src="assets/img/rg-plomberie-mobile.webp" width="400" height="866" alt=""></span></figure>
-        <figure class="fl fl--m" style="right:10%;bottom:0" data-depth="0.65"><span style="--r:4deg;--d:-5s"><img src="assets/img/split-hero-mobile.webp" width="400" height="866" alt=""></span></figure>
-      </div>
-      <div class="hv3__in">
-        <p class="pill"><span class="pill__dot" aria-hidden="true"></span>Recherche un CDI · Genève et Vaud</p>
-        <p class="hv3__who">Rizlene Berrag</p>
-        <h1 class="hv3__title"><span class="mask"><span>Développeuse full&#8209;stack,</span></span> <span class="mask"><span><em>data et IA</em>.</span></span></h1>
-        <p class="lead">Je termine mon Mastère Développement, IA et Big Data à l'IPSSI en octobre 2027, avec près de trois ans d'alternance derrière moi.</p>
-        <div class="cta">
-          <a class="btn" href="#projets-data">Voir mes projets</a>
-          <a class="btn btn--line" href="assets/doc/CV_Rizlene_Berrag.pdf" download>Télécharger mon CV</a>
-        </div>
-      </div>
+    <div class="slides">
+      <figure class="slide is-on" data-cap="Wagyu France, Saoudi Limousines, Split Distribution, Climhero"><picture><source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/img/galerie/h1m.webp" width="1080" height="1920"><img src="assets/img/galerie/h1.webp" srcset="assets/img/galerie/h1-s.webp 900w, assets/img/galerie/h1.webp 2240w" sizes="100vw" width="2240" height="1260" alt="Salle d'exposition au soleil où sont posées quatre de mes réalisations" fetchpriority="high"></picture></figure>
+      <figure class="slide" data-cap="La Chatterie du Temple des Fées et la Chatterie du Diamant Sauvage"><picture><source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/img/galerie/h2m.webp" width="1080" height="1920"><img src="assets/img/galerie/h2.webp" srcset="assets/img/galerie/h2-s.webp 900w, assets/img/galerie/h2.webp 2240w" sizes="100vw" width="2240" height="1260" alt="Les sites des deux chatteries exposés devant un mur où passe l'ombre d'un feuillage" loading="lazy" decoding="async"></picture></figure>
+      <figure class="slide" data-cap="Golden Wild Cats, Libre de nature, Crafterlity, RG Plomberie"><picture><source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/img/galerie/h3m.webp" width="1080" height="1920"><img src="assets/img/galerie/h3.webp" srcset="assets/img/galerie/h3-s.webp 900w, assets/img/galerie/h3.webp 2240w" sizes="100vw" width="2240" height="1260" alt="Cinq écrans de sites exposés dans une salle éclairée par le toit" loading="lazy" decoding="async"></picture></figure>
+      <figure class="slide" data-cap="Six écrans de téléphone, du site vitrine à l'application"><picture><source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/img/galerie/h4m.webp" width="1080" height="1920"><img src="assets/img/galerie/h4.webp" srcset="assets/img/galerie/h4-s.webp 900w, assets/img/galerie/h4.webp 2240w" sizes="100vw" width="2240" height="1260" alt="Six écrans de téléphone alignés devant un mur où passe l'ombre d'un feuillage" loading="lazy" decoding="async"></picture></figure>
     </div>
-
-    <dl class="facts">
-      <div><dt>Nationalité</dt><dd>française (UE)</dd></div>
-      <div><dt>Permis de travail</dt><dd>G, demandé par l'employeur</dd></div>
-      <div><dt>Domicile</dt><dd>Genevois français, installation prévue</dd></div>
-      <div><dt>Disponible</dt><dd>novembre 2027</dd></div>
-    </dl>
+    <div class="hero-title"><h1><span class="h-l" data-chars>Développeuse<br>full-stack</span><span class="h-bar" aria-hidden="true"></span><span class="h-r">data et IA</span></h1></div>
+    <p class="hero-cap"><span data-cap-out>Wagyu France, Saoudi Limousines, Split Distribution, Climhero</span><span class="hero-count"><span><b data-n>01</b> / 04</span><i class="hero-prog"><i></i></i></span></p>
   </section>
 
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker__row">
-      <span>Laravel</span><em>Python</em><span>Apache Spark</span><em>React Native</em><span>PostgreSQL</span><em>FastAPI</em><span>scikit-learn</span><em>Delta Lake</em><span>Docker</span><em>RAG</em>
-      <span>Laravel</span><em>Python</em><span>Apache Spark</span><em>React Native</em><span>PostgreSQL</span><em>FastAPI</em><span>scikit-learn</span><em>Delta Lake</em><span>Docker</span><em>RAG</em>
+  <section class="sec intro" id="intro" aria-labelledby="t-intro">
+    <span class="ring" aria-hidden="true"></span>
+    <p class="eyebrow rv">Rizlene Berrag</p>
+    <h2 class="display rv" id="t-intro" data-type>Je cherche un CDI à Genève ou dans le canton de Vaud.</h2>
+    <div class="cols">
+      <div class="prose rv">
+        <p>Je termine mon <strong>Mastère Développement, IA et Big Data</strong> à l'IPSSI en octobre 2027, avec près de trois ans d'alternance derrière moi.</p>
+        <p>En parallèle, je réalise des sites pour des clients en indépendante, et je mène chaque projet seule, du devis au suivi après la mise en ligne.</p>
+        <p class="more"><a class="ul" href="assets/doc/CV_Rizlene_Berrag.pdf" download>Télécharger mon CV →</a></p>
+      </div>
+      <dl class="sheet rv">
+        <div><dt>Disponible</dt><dd>novembre 2027</dd></div>
+        <div><dt>Nationalité</dt><dd>française (UE)</dd></div>
+        <div><dt>Travail</dt><dd>permis G, demandé par l'employeur</dd></div>
+        <div><dt>Domicile</dt><dd>Genevois français, installation prévue</dd></div>
+        <div><dt>Conduite</dt><dd>permis B, véhiculée</dd></div>
+      </dl>
     </div>
-  </div>
-
-  <section class="figures wrap" aria-label="Quelques chiffres">
-    <div class="figure reveal"><p class="figure__n">+<span data-count="20">20</span></p><p class="figure__t">sites conçus et développés, en indépendante et en alternance</p></div>
-    <div class="figure reveal"><p class="figure__n"><span data-count="693071">693 071</span></p><p class="figure__t">courses Uber et Lyft analysées avec Spark</p></div>
-    <div class="figure reveal"><p class="figure__n"><span data-count="304">304</span></p><p class="figure__t">tests automatisés sur un seul site client</p></div>
-    <div class="figure reveal"><p class="figure__n"><span data-count="3">3</span><em>ans</em></p><p class="figure__t">d'alternance, de 2024 à 2027</p></div>
-  </section>
-
-  <section class="sand" id="projets-data" aria-labelledby="titre-data">
-    <div class="wrap">
-      <header class="head reveal">
-        <p class="kicker"><em>01</em> Data et IA</p>
-        <h2 id="titre-data">Des données brutes <em>jusqu'au modèle</em>.</h2>
-        <p class="head__lead">Trois projets de mon Mastère à l'IPSSI. Le code des deux premiers est public sur GitHub.</p>
-      </header>
-
-      <article class="proj">
-        <div class="proj__text reveal">
-          <p class="meta">Mastère · 2026 · en équipe de trois</p>
-          <h3>Prédire le prix d'une nuitée Airbnb</h3>
-          <p>110 198 annonces de Bordeaux, Lyon, Paris et du Pays basque, dont 60 819 gardées après le nettoyage&nbsp;: prix stockés en texte, valeurs aberrantes coupées ville par ville, salles de bain extraites d'un champ texte. Trois modèles comparés. La Random Forest retenue se trompe en moyenne de 55 € par nuit.</p>
-          <p>Le modèle est servi par une API FastAPI qui refuse les demandes hors de son domaine, et une application Streamlit permet de l'essayer.</p>
-          <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>FastAPI</li><li>Streamlit</li></ul>
-          <a class="link" href="https://github.com/RizleneBERRAG/ia-airbnb-prix-nuitee" target="_blank" rel="noopener">Voir le code sur GitHub</a>
-        </div>
-        <figure class="viz reveal" data-viz aria-label="Score R² des trois modèles sur le jeu de test">
-          <figcaption class="viz__cap">Score R² sur le jeu de test</figcaption>
-          <p class="viz__big"><span data-count="0.684" data-decimals="3">0,684</span></p>
-          <p class="viz__sub">pour la Random Forest, le modèle retenu</p>
-          <div class="bars">
-            <div class="bar" style="--v:.237"><span class="bar__label">Régression simple</span><span class="bar__track"><span class="bar__fill"></span></span><span class="bar__value">0,237</span></div>
-            <div class="bar" style="--v:.484"><span class="bar__label">Régression multiple</span><span class="bar__track"><span class="bar__fill"></span></span><span class="bar__value">0,484</span></div>
-            <div class="bar bar--best" style="--v:.684"><span class="bar__label">Random Forest</span><span class="bar__track"><span class="bar__fill"></span></span><span class="bar__value">0,684</span></div>
-          </div>
-          <p class="viz__note">Erreur moyenne par nuit&nbsp;: 94,90 €, puis 76,82 €, puis 55,21 €.</p>
-        </figure>
-      </article>
-
-      <article class="proj proj--flip">
-        <div class="proj__text reveal">
-          <p class="meta">Mastère · 2026</p>
-          <h3>Un lakehouse avec Hadoop et Spark</h3>
-          <p>693 071 courses Uber et Lyft croisées heure par heure avec des relevés météo, dans une architecture bronze, silver, gold qui tourne sous Docker. 99,57 % des courses trouvent leur relevé à l'heure près, les autres à la journée.</p>
-          <p>Les tests statistiques montrent que la pluie et l'heure ne changent pas le prix, qui est lié à la distance (corrélation de 0,33). Un K-Means sépare les trajets courts des longs.</p>
-          <ul class="tags"><li>Spark</li><li>Delta Lake</li><li>Hadoop</li><li>Docker</li><li>K-Means</li></ul>
-          <a class="link" href="https://github.com/RizleneBERRAG/hadoop-kaggle" target="_blank" rel="noopener">Voir le code sur GitHub</a>
-        </div>
-        <figure class="viz reveal" data-viz aria-label="Chaîne de données du lakehouse">
-          <figcaption class="viz__cap">La chaîne de données</figcaption>
-          <div class="pipe">
-            <span class="pipe__dot" aria-hidden="true"></span>
-            <ol>
-              <li class="pipe__step pipe__step--bronze"><b>Bronze</b><span>693 071 courses brutes et les relevés météo</span></li>
-              <li class="pipe__step pipe__step--silver"><b>Silver</b><span>637 976 courses nettoyées, jointes à la météo</span></li>
-              <li class="pipe__step pipe__step--gold"><b>Gold</b><span>8 tables d'analyse</span></li>
-              <li class="pipe__step pipe__step--dash"><b>Tableau de bord</b><span>5 onglets</span></li>
-            </ol>
-          </div>
-        </figure>
-      </article>
-
-      <article class="proj">
-        <div class="proj__text reveal">
-          <p class="meta">Mémoire de Mastère · en cours</p>
-          <h3>Fiabiliser un assistant IA avec le RAG</h3>
-          <p>Un grand modèle de langage invente parfois des réponses. Mon mémoire étudie dans quelle mesure une architecture RAG, bien évaluée et sécurisée, réduit ces hallucinations tout en gardant des réponses pertinentes, à jour et traçables.</p>
-          <p>Le terrain d'étude&nbsp;: la réglementation de la facture électronique en France, un domaine où les textes officiels sont publics et où une erreur coûte cher.</p>
-          <ul class="tags"><li>LLM</li><li>RAG</li><li>Évaluation</li><li>Recherche documentaire</li></ul>
-        </div>
-        <figure class="viz viz--rag reveal" data-viz data-rag aria-label="Fonctionnement d'un assistant RAG">
-          <figcaption class="viz__cap">Le principe du RAG</figcaption>
-          <p class="ask"><span class="ask__label">Question</span><span class="ask__text" data-type>Quand la facture électronique devient-elle obligatoire pour mon entreprise&nbsp;?</span></p>
-          <ol class="steps">
-            <li><b>Recherche</b><span>dans les textes officiels</span></li>
-            <li><b>Passages retrouvés</b><span>les plus proches de la question</span></li>
-            <li><b>Réponse</b><span>rédigée à partir de ces passages</span></li>
-            <li><b>Sources</b><span>chaque réponse cite ses textes</span></li>
-          </ol>
-        </figure>
-      </article>
+    <div class="four figures" aria-label="Quelques chiffres">
+      <div class="rv"><p class="fig-n">+<span data-count="20">20</span></p><p>sites conçus et développés, en indépendante et en alternance</p></div>
+      <div class="rv"><p class="fig-n"><span data-count="693071">693&nbsp;071</span></p><p>courses Uber et Lyft analysées avec Spark</p></div>
+      <div class="rv"><p class="fig-n"><span data-count="304">304</span></p><p>tests automatisés sur un seul site client</p></div>
+      <div class="rv"><p class="fig-n"><span data-count="3">3</span> ans</p><p>d'alternance, de 2024 à 2027</p></div>
     </div>
   </section>
 
-  <section class="cases" id="projets-web" aria-labelledby="titre-web">
-    <div class="wrap">
-      <header class="head reveal">
-        <p class="kicker"><em>02</em> Sites et applications</p>
-        <h2 id="titre-web">Du site vitrine <em>à l'application</em>.</h2>
-        <p class="head__lead">D'abord trois sites en ligne chez mes clients, deux élevages de chats et un artisan plombier, suivis du premier rendez-vous à la mise en ligne. Puis une sélection de mes autres réalisations. <span class="hint">Survolez une capture pour faire défiler la page.</span></p>
-      </header>
-
-      <article class="case">
-        <div class="case__media reveal">
-          <a class="frame" href="https://chatteriedutempledesfees.fr/" target="_blank" rel="noopener" data-cursor="Voir le site" aria-label="Ouvrir le site de La Chatterie du Temple des Fées">
-            <span class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><em>chatteriedutempledesfees.fr</em></span>
-            <span class="frame__view"><img src="assets/img/temple-des-fees.webp" width="1280" height="2400" loading="lazy" alt="Page d'accueil du site de La Chatterie du Temple des Fées"></span>
-          </a>
-          <span class="phone" aria-hidden="true"><img src="assets/img/temple-des-fees-mobile.webp" width="400" height="866" loading="lazy" alt=""></span>
-        </div>
-        <div class="case__text reveal">
-          <p class="meta">Élevage de Maine Coon · Drôme · 2026</p>
-          <h3>La Chatterie du Temple des Fées</h3>
-          <p>Site sur mesure en Laravel. L'élevage gère ses chats, ses portées et ses chatons depuis un espace d'administration, et les familles envoient leur demande d'adoption en ligne, avec un e-mail de suivi de chaque côté.</p>
-          <p>Référencement soigné (données structurées, sitemap, Search Console) et 304 tests automatisés.</p>
-          <ul class="tags"><li>Laravel</li><li>Filament</li><li>MySQL</li><li>SEO</li><li>Tests</li></ul>
-          <a class="link" href="https://chatteriedutempledesfees.fr/" target="_blank" rel="noopener">Voir le site</a>
-        </div>
+  <section class="sequence" id="realisations" aria-labelledby="t-real">
+    <div class="seq-stage">
+      <div class="seq-text">
+        <header class="seq-head">
+          <p class="eyebrow left">Réalisations</p>
+          <h2 class="sr-only" id="t-real">Réalisations en ligne chez mes clients</h2>
+        </header>
+        <div class="seq-items">
+      <article class="seq-item is-on">
+        <p class="seq-meta">Élevage de Maine Coon · Drôme · 2026</p>
+        <h3 class="seq-title">La Chatterie du Temple des Fées</h3>
+        <p class="seq-p">Site sur mesure en Laravel. L'élevage gère ses chats, ses portées et ses chatons depuis un espace d'administration, et les familles envoient leur demande d'adoption en ligne, avec un e-mail de suivi de chaque côté.</p>
+        <p class="seq-fig"><b>304</b><span>tests automatisés, données structurées, sitemap et Search Console</span></p>
+        <p class="seq-tech">Laravel · Filament · MySQL · SEO</p>
+        <p><a class="ul" href="https://chatteriedutempledesfees.fr/" target="_blank" rel="noopener">Voir chatteriedutempledesfees.fr →</a></p>
       </article>
-
-      <article class="case case--flip">
-        <div class="case__media reveal">
-          <a class="frame" href="https://chatterie-du-diamant-sauvage.fr/" target="_blank" rel="noopener" data-cursor="Voir le site" aria-label="Ouvrir le site de la Chatterie du Diamant Sauvage">
-            <span class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><em>chatterie-du-diamant-sauvage.fr</em></span>
-            <span class="frame__view"><img src="assets/img/diamant-sauvage.webp" width="1280" height="2400" loading="lazy" alt="Page d'accueil du site de la Chatterie du Diamant Sauvage"></span>
-          </a>
-          <span class="phone" aria-hidden="true"><img src="assets/img/diamant-sauvage-mobile.webp" width="400" height="866" loading="lazy" alt=""></span>
-        </div>
-        <div class="case__text reveal">
-          <p class="meta">Élevage de Bengal · Isère · 2026</p>
-          <h3>Chatterie du Diamant Sauvage</h3>
-          <p>Refonte du site sous Laravel 12, puis travail de référencement&nbsp;: une seule adresse pour tout le site, descriptions propres à chaque page, fiche Google retravaillée.</p>
-          <p class="quote">La chatterie est <em>1<sup>re</sup> sur Google Maps</em> pour «&nbsp;chatterie bengal Isère&nbsp;».</p>
-          <ul class="tags"><li>Laravel</li><li>SEO</li><li>Google Business</li><li>Search Console</li></ul>
-          <a class="link" href="https://chatterie-du-diamant-sauvage.fr/" target="_blank" rel="noopener">Voir le site</a>
-        </div>
+      <article class="seq-item">
+        <p class="seq-meta">Élevage de Bengal · Isère · 2026</p>
+        <h3 class="seq-title">Chatterie du Diamant Sauvage</h3>
+        <p class="seq-p">Refonte du site sous Laravel 12, puis travail de référencement&nbsp;: une seule adresse pour tout le site, descriptions propres à chaque page, fiche Google retravaillée.</p>
+        <p class="seq-fig"><b>1<sup>re</sup></b><span>sur Google Maps pour «&nbsp;chatterie bengal Isère&nbsp;»</span></p>
+        <p class="seq-tech">Laravel · SEO · Google Business · Search Console</p>
+        <p><a class="ul" href="https://chatterie-du-diamant-sauvage.fr/" target="_blank" rel="noopener">Voir chatterie-du-diamant-sauvage.fr →</a></p>
       </article>
-
-      <article class="case">
-        <div class="case__media reveal">
-          <a class="frame" href="https://rgplomberie.com/" target="_blank" rel="noopener" data-cursor="Voir le site" aria-label="Ouvrir le site de RG Plomberie">
-            <span class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><em>rgplomberie.com</em></span>
-            <span class="frame__view"><img src="assets/img/rg-plomberie.webp" width="1280" height="2400" loading="lazy" alt="Page d'accueil du site de RG Plomberie"></span>
-          </a>
-          <span class="phone" aria-hidden="true"><img src="assets/img/rg-plomberie-mobile.webp" width="400" height="866" loading="lazy" alt=""></span>
-        </div>
-        <div class="case__text reveal">
-          <p class="meta">Plombier chauffagiste · Est lyonnais · 2026</p>
-          <h3>RG Plomberie</h3>
-          <p>Site vitrine en pages statiques générées, rapide à charger, avec un comparateur avant/après sur l'accueil et des boutons d'appel toujours visibles sur téléphone.</p>
-          <p>Référencement local, fiche Google et campagnes Google Ads pour faire venir les demandes de devis.</p>
-          <ul class="tags"><li>Site statique</li><li>JavaScript</li><li>SEO local</li><li>Google Ads</li></ul>
-          <a class="link" href="https://rgplomberie.com/" target="_blank" rel="noopener">Voir le site</a>
-        </div>
+      <article class="seq-item">
+        <p class="seq-meta">Plombier chauffagiste · Est lyonnais · 2026</p>
+        <h3 class="seq-title">RG Plomberie</h3>
+        <p class="seq-p">Site vitrine en pages statiques générées, rapide à charger, avec un comparateur avant/après sur l'accueil et des boutons d'appel toujours visibles sur téléphone. Référencement local, fiche Google et campagnes Google Ads pour faire venir les demandes de devis.</p>
+        
+        <p class="seq-tech">Site statique · JavaScript · SEO local · Google Ads</p>
+        <p><a class="ul" href="https://rgplomberie.com/" target="_blank" rel="noopener">Voir rgplomberie.com →</a></p>
       </article>
-
-      <div class="works" id="realisations">
-        <div class="w3" data-w3>
-          <div class="w3__head reveal">
-            <h3>D'autres <em>réalisations</em></h3>
-            <p>Ouvrez un projet pour le parcourir en entier, sur ordinateur et sur téléphone.</p>
-          </div>
-          <div class="w3__cols">
-            <div class="w3__col" data-speed="-0.10">
-              <button class="w3__item" type="button" data-view data-name="Climhero" data-meta="Génie climatique · Site vitrine" data-page="assets/img/travaux/climhero-page.webp" data-mobile="assets/img/travaux/climhero-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Climhero">
-                <span class="w3__view" style="--h:2.5;--v:1.15"><img src="assets/img/travaux/climhero-carte.webp" width="800" height="2000" loading="lazy" alt="Page d'accueil du site Climhero"></span>
-                <span class="w3__cap"><b>Climhero</b><span>Génie climatique · Site vitrine</span></span>
-              </button>
-              <button class="w3__item" type="button" data-view data-name="Libre de nature" data-meta="Animation nature · Site vitrine" data-page="assets/img/travaux/libre-de-nature-page.webp" data-mobile="assets/img/travaux/libre-de-nature-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Libre de nature">
-                <span class="w3__view" style="--h:2.5;--v:0.625"><img src="assets/img/travaux/libre-de-nature-carte.webp" width="800" height="2000" loading="lazy" alt="Page d'accueil du site Libre de nature"></span>
-                <span class="w3__cap"><b>Libre de nature</b><span>Animation nature · Site vitrine</span></span>
-              </button>
-              <button class="w3__item" type="button" data-view data-name="Golden Wild Cats" data-meta="Élevage félin · Site vitrine · Suisse" data-page="assets/img/travaux/golden-page.webp" data-mobile="assets/img/travaux/golden-mobile.webp" data-url="https://rizleneberrag.github.io/golden-wild-cats/" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Golden Wild Cats">
-                <span class="w3__view" style="--h:2.5;--v:1"><img src="assets/img/travaux/golden-carte.webp" width="800" height="2000" loading="lazy" alt="Page d'accueil du site Golden Wild Cats"></span>
-                <span class="w3__cap"><b>Golden Wild Cats</b><span>Élevage félin · Site vitrine · Suisse</span></span>
-              </button>
-            </div>
-            <div class="w3__col" data-speed="0.08">
-              <button class="w3__item" type="button" data-view data-name="Wagyu France" data-meta="Boucherie premium · Boutique en ligne" data-page="assets/img/travaux/wagyu-page.webp" data-mobile="assets/img/travaux/wagyu-mobile.webp" data-url="https://rizleneberrag.github.io/wagyu-france/" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Wagyu France">
-                <span class="w3__view" style="--h:2.5;--v:0.85"><img src="assets/img/travaux/wagyu-carte.webp" width="800" height="2000" loading="lazy" alt="Page d'accueil du site Wagyu France"></span>
-                <span class="w3__cap"><b>Wagyu France</b><span>Boucherie premium · Boutique en ligne</span></span>
-              </button>
-              <button class="w3__item" type="button" data-view data-name="Saoudi Limousines" data-meta="Chauffeur privé · Appli de réservation" data-page="assets/img/travaux/limousines-page.webp" data-mobile="assets/img/travaux/limousines-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir les écrans de l'application Saoudi Limousines">
-                <span class="w3__view" style="--h:4.143;--v:1.5"><img src="assets/img/travaux/limousines-carte.webp" width="800" height="3314" loading="lazy" alt="Écrans de l'application Saoudi Limousines, de la réservation au reçu"></span>
-                <span class="w3__cap"><b>Saoudi Limousines</b><span>Chauffeur privé · Appli de réservation</span></span>
-              </button>
-            </div>
-            <div class="w3__col" data-speed="-0.18">
-              <button class="w3__item" type="button" data-view data-name="Split Distribution" data-meta="Distribution CVC · Site professionnel" data-page="assets/img/travaux/split-page.webp" data-mobile="assets/img/travaux/split-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Split Distribution">
-                <span class="w3__view" style="--h:2.5;--v:1.25"><img src="assets/img/travaux/split-carte.webp" width="800" height="2000" loading="lazy" alt="Page d'accueil du site Split Distribution"></span>
-                <span class="w3__cap"><b>Split Distribution</b><span>Distribution CVC · Site professionnel</span></span>
-              </button>
-              <button class="w3__item" type="button" data-view data-name="Crafterlity" data-meta="Artisans à domicile · Lancement d'appli" data-page="assets/img/travaux/crafterlity-page.webp" data-mobile="assets/img/travaux/crafterlity-mobile.webp" data-url="https://rizleneberrag.github.io/crafterlity/" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Crafterlity">
-                <span class="w3__view" style="--h:2.5;--v:1.35"><img src="assets/img/travaux/crafterlity-carte.webp" width="800" height="2000" loading="lazy" alt="Page d'accueil du site Crafterlity"></span>
-                <span class="w3__cap"><b>Crafterlity</b><span>Artisans à domicile · Lancement d'appli</span></span>
-              </button>
-            </div>
-          </div>
         </div>
+        <p class="seq-foot" aria-hidden="true"><span class="seq-count"><b>01</b> / 03</span><span class="seq-prog"><i></i></span><span>En ligne</span></p>
       </div>
+      <div class="seq-media">
+        <figure class="seq-shot"><a href="https://chatteriedutempledesfees.fr/" target="_blank" rel="noopener" data-cursor="Voir le site" aria-label="Ouvrir le site La Chatterie du Temple des Fées" tabindex="-1"><img src="assets/img/galerie/s-temple.webp" srcset="assets/img/galerie/s-temple-s.webp 900w, assets/img/galerie/s-temple.webp 1600w" sizes="(max-width: 960px) 100vw, 62vw" width="1600" height="1600" alt="Le site de La Chatterie du Temple des Fées sur ordinateur et sur téléphone, exposé dans une salle claire" loading="lazy" decoding="async"></a></figure>
+        <figure class="seq-shot"><a href="https://chatterie-du-diamant-sauvage.fr/" target="_blank" rel="noopener" data-cursor="Voir le site" aria-label="Ouvrir le site Chatterie du Diamant Sauvage" tabindex="-1"><img src="assets/img/galerie/s-diamant.webp" srcset="assets/img/galerie/s-diamant-s.webp 900w, assets/img/galerie/s-diamant.webp 1600w" sizes="(max-width: 960px) 100vw, 62vw" width="1600" height="1600" alt="Le site de la Chatterie du Diamant Sauvage sur ordinateur et sur téléphone, sous l'ombre d'un feuillage" loading="lazy" decoding="async"></a></figure>
+        <figure class="seq-shot"><a href="https://rgplomberie.com/" target="_blank" rel="noopener" data-cursor="Voir le site" aria-label="Ouvrir le site RG Plomberie" tabindex="-1"><img src="assets/img/galerie/s-rg.webp" srcset="assets/img/galerie/s-rg-s.webp 900w, assets/img/galerie/s-rg.webp 1600w" sizes="(max-width: 960px) 100vw, 62vw" width="1600" height="1600" alt="Le site de RG Plomberie sur ordinateur et sur téléphone, exposé dans une salle claire" loading="lazy" decoding="async"></a></figure>
+      </div>
+    </div>
+  </section>
 
-      <article class="app reveal">
-        <div class="app__phone" aria-hidden="true">
-          <div class="app__screen">
-            <p class="app__hello">Bonjour <em>Coach</em></p>
-            <div class="app__ai"><b>Nakio</b><span>3 adhérents n'ont pas réglé leur cotisation. Je prépare un rappel&nbsp;?</span></div>
-            <div class="app__row"><span>Séance du soir</span><b>18 présents</b></div>
-            <div class="app__row"><span>Groupe compétition</span><b>12 inscrits</b></div>
-            <div class="app__nav"><i></i><i></i><i class="on"></i><i></i><i></i></div>
-          </div>
-        </div>
-        <div class="app__text">
-          <p class="meta">Application mobile · en développement</p>
-          <h3>Nakio, <em>la gestion d'un club sportif</em></h3>
+  <section class="sec work" aria-labelledby="t-mos">
+    <p class="eyebrow rv">Sites et applications</p>
+    <h2 class="display rv" id="t-mos" data-type>Du site vitrine à l'application.</h2>
+    <p class="lead rv">Ouvrez un projet pour le parcourir en entier, sur ordinateur et sur téléphone.</p>
+    <div class="mosaic">
+    <button class="tile" type="button" style="--c:7;--r:4" data-view data-name="Climhero" data-meta="Génie climatique · Site vitrine" data-page="assets/img/travaux/climhero-page.webp" data-mobile="assets/img/travaux/climhero-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Climhero"><span class="ph"><img src="assets/img/galerie/t-climhero.webp" srcset="assets/img/galerie/t-climhero-s.webp 900w, assets/img/galerie/t-climhero.webp 1500w" sizes="(max-width: 760px) 100vw, 54vw" width="1500" height="1125" alt="" loading="lazy" decoding="async"></span><span class="cap"><b>Climhero</b><span>Génie climatique · Site vitrine</span></span></button>
+    <button class="tile" type="button" style="--c:5;--r:4" data-view data-name="Libre de nature" data-meta="Animation nature · Site vitrine" data-page="assets/img/travaux/libre-de-nature-page.webp" data-mobile="assets/img/travaux/libre-de-nature-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Libre de nature"><span class="ph"><img src="assets/img/galerie/t-libre.webp" srcset="assets/img/galerie/t-libre-s.webp 900w, assets/img/galerie/t-libre.webp 1500w" sizes="(max-width: 760px) 100vw, 38vw" width="1500" height="1125" alt="" loading="lazy" decoding="async"></span><span class="cap"><b>Libre de nature</b><span>Animation nature · Site vitrine</span></span></button>
+    <button class="tile" type="button" style="--c:4;--r:3" data-view data-name="Wagyu France" data-meta="Boucherie premium · Boutique en ligne" data-page="assets/img/travaux/wagyu-page.webp" data-mobile="assets/img/travaux/wagyu-mobile.webp" data-url="https://rizleneberrag.github.io/wagyu-france/" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Wagyu France"><span class="ph"><img src="assets/img/galerie/t-wagyu.webp" srcset="assets/img/galerie/t-wagyu-s.webp 900w, assets/img/galerie/t-wagyu.webp 1500w" sizes="(max-width: 760px) 100vw, 31vw" width="1500" height="1125" alt="" loading="lazy" decoding="async"></span><span class="cap"><b>Wagyu France</b><span>Boucherie premium · Boutique en ligne</span></span></button>
+    <button class="tile" type="button" style="--c:4;--r:3" data-view data-name="Saoudi Limousines" data-meta="Chauffeur privé · Appli de réservation" data-page="assets/img/travaux/limousines-page.webp" data-mobile="assets/img/travaux/limousines-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir les écrans de l'application de Saoudi Limousines"><span class="ph"><img src="assets/img/galerie/t-limousines.webp" srcset="assets/img/galerie/t-limousines-s.webp 900w, assets/img/galerie/t-limousines.webp 1500w" sizes="(max-width: 760px) 100vw, 31vw" width="1500" height="1125" alt="" loading="lazy" decoding="async"></span><span class="cap"><b>Saoudi Limousines</b><span>Chauffeur privé · Appli de réservation</span></span></button>
+    <button class="tile" type="button" style="--c:4;--r:3" data-view data-name="Golden Wild Cats" data-meta="Élevage félin · Site vitrine · Suisse" data-page="assets/img/travaux/golden-page.webp" data-mobile="assets/img/travaux/golden-mobile.webp" data-url="https://rizleneberrag.github.io/golden-wild-cats/" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Golden Wild Cats"><span class="ph"><img src="assets/img/galerie/t-golden.webp" srcset="assets/img/galerie/t-golden-s.webp 900w, assets/img/galerie/t-golden.webp 1500w" sizes="(max-width: 760px) 100vw, 31vw" width="1500" height="1125" alt="" loading="lazy" decoding="async"></span><span class="cap"><b>Golden Wild Cats</b><span>Élevage félin · Site vitrine · Suisse</span></span></button>
+    <button class="tile" type="button" style="--c:5;--r:4" data-view data-name="Crafterlity" data-meta="Artisans à domicile · Lancement d'appli" data-page="assets/img/travaux/crafterlity-page.webp" data-mobile="assets/img/travaux/crafterlity-mobile.webp" data-url="https://rizleneberrag.github.io/crafterlity/" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Crafterlity"><span class="ph"><img src="assets/img/galerie/t-crafterlity.webp" srcset="assets/img/galerie/t-crafterlity-s.webp 900w, assets/img/galerie/t-crafterlity.webp 1500w" sizes="(max-width: 760px) 100vw, 38vw" width="1500" height="1125" alt="" loading="lazy" decoding="async"></span><span class="cap"><b>Crafterlity</b><span>Artisans à domicile · Lancement d'appli</span></span></button>
+    <button class="tile" type="button" style="--c:7;--r:4" data-view data-name="Split Distribution" data-meta="Distribution CVC · Site professionnel" data-page="assets/img/travaux/split-page.webp" data-mobile="assets/img/travaux/split-mobile.webp" data-cursor="Parcourir" aria-label="Parcourir la page d'accueil de Split Distribution"><span class="ph"><img src="assets/img/galerie/t-split.webp" srcset="assets/img/galerie/t-split-s.webp 900w, assets/img/galerie/t-split.webp 1500w" sizes="(max-width: 760px) 100vw, 54vw" width="1500" height="1125" alt="" loading="lazy" decoding="async"></span><span class="cap"><b>Split Distribution</b><span>Distribution CVC · Site professionnel</span></span></button>
+    </div>
+  </section>
+
+  <section class="sec rows first-row" aria-label="Nakio">
+    <article class="row">
+      <div class="row-media rv-clip"><img src="assets/img/galerie/nakio.webp" srcset="assets/img/galerie/nakio-s.webp 900w, assets/img/galerie/nakio.webp 1500w" sizes="(max-width: 960px) 100vw, 55vw" width="1500" height="1500" alt="L'écran d'accueil de l'application Nakio, présenté sur un socle" loading="lazy" decoding="async"></div>
+      <div class="row-text">
+        <p class="eyebrow left rv">Application mobile</p>
+        <h3 class="rv">Nakio, la gestion d'un club sportif</h3>
+        <div class="prose rv">
           <p>Adhérents, cotisations, groupes, présences et suivi sportif dans une seule application, avec un assistant IA au centre&nbsp;: il repère ce qui demande une action et propose de s'en occuper.</p>
-          <p>Une API Laravel et une application mobile Expo, construites avec un club de boxe pilote à Vénissieux.</p>
-          <ul class="tags"><li>Laravel</li><li>PostgreSQL</li><li>Expo</li><li>React Native</li><li>IA</li></ul>
+          <p>Une API Laravel et une application mobile Expo, en cours de développement avec un club de boxe pilote à Vénissieux.</p>
+        </div>
+        <p class="tech rv">Laravel · PostgreSQL · Expo · React Native · IA</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="data" id="data" aria-labelledby="t-data">
+    <div class="sec">
+      <p class="eyebrow rv">Data et IA</p>
+      <h2 class="display rv" id="t-data" data-type>Des données brutes jusqu'au modèle.</h2>
+      <div class="cols">
+        <div class="rv">
+          <p class="kind">Mastère · 2026</p>
+          <h3 class="h-data">Un lakehouse avec Hadoop et Spark</h3>
+          <div class="prose"><p>693&nbsp;071 courses Uber et Lyft croisées heure par heure avec des relevés météo, dans une architecture bronze, silver, gold qui tourne sous Docker. 99,57&nbsp;% des courses trouvent leur relevé à l'heure près, les autres à la journée.</p></div>
+        </div>
+        <div class="prose rv">
+          <p>Les tests statistiques montrent que la pluie et l'heure ne changent pas le prix, qui est lié à la distance (corrélation de 0,33). Un <span class="nb">K-Means</span> sépare les trajets courts des longs.</p>
+          <p class="tech">Spark · Delta Lake · Hadoop · Docker · <span class="nb">K-Means</span></p>
+          <p class="more"><a class="ul" href="https://github.com/RizleneBERRAG/hadoop-kaggle" target="_blank" rel="noopener">Voir le code sur GitHub →</a></p>
+        </div>
+      </div>
+    </div>
+    <figure class="chaine">
+      <div class="chaine-img rv-clip"><img src="assets/img/galerie/lakehouse.webp" srcset="assets/img/galerie/lakehouse-s.webp 900w, assets/img/galerie/lakehouse.webp 2600w" sizes="100vw" width="2600" height="980" alt="Quatre volumes : des cubes bronze en vrac, les mêmes cubes argentés et rangés, huit colonnes dorées, cinq panneaux" loading="lazy" decoding="async"></div>
+      <figcaption class="four">
+        <div class="rv"><h4>Bronze</h4><p>693&nbsp;071 courses brutes et les relevés météo</p></div>
+        <div class="rv"><h4>Silver</h4><p>637&nbsp;976 courses nettoyées, jointes à la météo</p></div>
+        <div class="rv"><h4>Gold</h4><p>8 tables d'analyse</p></div>
+        <div class="rv"><h4>Tableau de bord</h4><p>5 onglets pour explorer les résultats</p></div>
+      </figcaption>
+    </figure>
+
+    <div class="sec rows">
+      <article class="row">
+        <figure class="row-fig">
+          <div class="row-media wide rv-clip"><img src="assets/img/galerie/modeles.webp" srcset="assets/img/galerie/modeles-s.webp 900w, assets/img/galerie/modeles.webp 1500w" sizes="(max-width: 960px) 100vw, 55vw" width="1500" height="1200" alt="Trois volumes dont la hauteur suit le score R² de chaque modèle" loading="lazy" decoding="async"></div>
+          <figcaption class="scores rv"><span><b>0,237</b>Régression simple</span><span><b>0,484</b>Régression multiple</span><span class="best"><b>0,684</b>Random Forest</span></figcaption>
+        </figure>
+        <div class="row-text">
+          <p class="kind rv">Mastère · 2026 · en équipe de trois</p>
+          <h3 class="rv">Prédire le prix d'une nuitée Airbnb</h3>
+          <div class="prose rv">
+            <p>110&nbsp;198 annonces de Bordeaux, Lyon, Paris et du Pays basque, dont 60&nbsp;819 gardées après le nettoyage. Trois modèles comparés sur leur score R². La Random Forest retenue se trompe en moyenne de 55&nbsp;€ par nuit, contre 95&nbsp;€ pour la régression simple.</p>
+            <p>Le modèle est servi par une API FastAPI qui refuse les demandes hors de son domaine, et une application Streamlit permet de l'essayer.</p>
+          </div>
+          <p class="tech rv">Python · pandas · <span class="nb">scikit-learn</span> · FastAPI · Streamlit</p>
+          <p class="more rv"><a class="ul" href="https://github.com/RizleneBERRAG/ia-airbnb-prix-nuitee" target="_blank" rel="noopener">Voir le code sur GitHub →</a></p>
+        </div>
+      </article>
+      <article class="row">
+        <div class="row-media wide rv-clip"><img src="assets/img/galerie/rag.webp" srcset="assets/img/galerie/rag-s.webp 900w, assets/img/galerie/rag.webp 1500w" sizes="(max-width: 960px) 100vw, 55vw" width="1500" height="1200" alt="Un mur de feuilles dont quatre, en orange, sortent du rang" loading="lazy" decoding="async"></div>
+        <div class="row-text">
+          <p class="kind rv">Mémoire de Mastère · en cours</p>
+          <h3 class="rv">Fiabiliser un assistant IA avec le RAG</h3>
+          <div class="prose rv">
+            <p>Un grand modèle de langage invente parfois des réponses. Mon mémoire étudie dans quelle mesure une architecture RAG, bien évaluée et sécurisée, réduit ces hallucinations&nbsp;: l'assistant cherche d'abord les passages utiles dans les textes officiels, rédige à partir d'eux, puis cite ses sources.</p>
+            <p>Le terrain d'étude&nbsp;: la réglementation de la facture électronique en France, un domaine où les textes sont publics et où une erreur coûte cher.</p>
+          </div>
+          <p class="tech rv">LLM · RAG · Évaluation · Recherche documentaire</p>
         </div>
       </article>
     </div>
   </section>
 
-  <section class="about" id="a-propos" aria-labelledby="titre-about">
-    <div class="wrap about__in">
-      <div class="about__text">
-        <p class="kicker reveal"><em>03</em> À propos</p>
-        <h2 id="titre-about" class="reveal">Lyonnaise, <em>bientôt dans le Genevois</em>.</h2>
-        <p class="reveal">J'ai commencé avec un BTS SIO à Lyon, puis j'ai enchaîné les alternances&nbsp;: un CRM et des outils métier chez REZA CONSEILS, la digitalisation chez Split Distribution. En parallèle, je réalise des sites pour des clients en indépendante, et je mène chaque projet seule, du devis au suivi après la mise en ligne.</p>
-        <p class="reveal">Je touche à tout&nbsp;: web, mobile, data et IA. C'est ce mélange que je veux garder dans mon premier poste.</p>
+  <section class="quote" aria-label="Ce que je cherche">
+    <div class="q-bg"><picture><source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/img/galerie/murm.webp" width="1080" height="1920"><img src="assets/img/galerie/mur.webp" srcset="assets/img/galerie/mur-s.webp 900w, assets/img/galerie/mur.webp 2240w" sizes="100vw" width="2240" height="1260" alt="" loading="lazy" decoding="async"></picture></div>
+    <p class="q-in" data-words>Je touche à tout&nbsp;: web, mobile, data et IA. C'est ce mélange que je veux garder dans mon premier poste.</p>
+  </section>
+
+  <section class="sec duo" id="a-propos" aria-labelledby="t-about">
+    <div class="duo-media">
+      <span class="duo-block" aria-hidden="true"></span>
+      <div class="duo-img rv-clip"><img src="assets/img/galerie/atelier.webp" srcset="assets/img/galerie/atelier-s.webp 900w, assets/img/galerie/atelier.webp 1400w" sizes="(max-width: 960px) 90vw, 40vw" width="1400" height="1600" alt="Un poste de travail au soleil, avec du code à l'écran" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="duo-text">
+      <p class="eyebrow left rv">À propos</p>
+      <h2 class="display rv" id="t-about" data-type>Lyonnaise, bientôt dans le Genevois.</h2>
+      <div class="prose rv">
+        <p>J'ai commencé avec un BTS SIO à Lyon, puis j'ai enchaîné les alternances&nbsp;: un CRM et des outils métier chez REZA CONSEILS, la digitalisation chez Split Distribution.</p>
       </div>
-      <aside class="card reveal" aria-label="En bref">
-        <p class="card__title">En bref</p>
-        <dl>
-          <div><dt>Langues</dt><dd>français, langue maternelle<br>anglais, courant à l'écrit technique, intermédiaire à l'oral<br>espagnol, scolaire</dd></div>
-          <div><dt>Sport</dt><dd>boxe en compétition, ancienne membre du bureau de mon club</dd></div>
-          <div><dt>Aussi</dt><dd>la culture japonaise</dd></div>
-          <div><dt>Mobilité</dt><dd>permis de conduire</dd></div>
-        </dl>
-      </aside>
+      <dl class="sheet rv">
+        <div><dt>Français</dt><dd>langue maternelle</dd></div>
+        <div><dt>Anglais</dt><dd>courant à l'écrit technique, intermédiaire à l'oral</dd></div>
+        <div><dt>Espagnol</dt><dd>scolaire</dd></div>
+        <div><dt>Sport</dt><dd>boxe en compétition, ancienne membre du bureau de mon club</dd></div>
+        <div><dt>Aussi</dt><dd>la culture japonaise</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="journey" id="parcours" aria-labelledby="titre-parcours">
-    <div class="wrap">
-      <header class="head reveal">
-        <p class="kicker"><em>04</em> Parcours</p>
-        <h2 id="titre-parcours">Près de trois ans <em>en entreprise</em> avant le diplôme.</h2>
-      </header>
-      <div class="cols">
-        <div>
-          <h3 class="cols__title reveal">Expériences</h3>
-          <ol class="timeline">
-            <li class="reveal"><p class="timeline__date">2026 à 2027</p><div><p class="timeline__what">Chargée de développement informatique et de digitalisation</p><p class="timeline__where">Split Distribution, Saint-Priest · apprentissage</p></div></li>
-            <li class="reveal"><p class="timeline__date">Depuis 2026</p><div><p class="timeline__what">Développeuse web indépendante</p><p class="timeline__where">Nakio · sites pour des artisans et des éleveurs</p></div></li>
-            <li class="reveal"><p class="timeline__date">2024 à 2026</p><div><p class="timeline__what">Développeuse web en alternance</p><p class="timeline__where">REZA CONSEILS, groupe Infiny Environnement · CRM, outils métier, contrôle de dossiers par OCR</p></div></li>
-            <li class="reveal"><p class="timeline__date">2023 et 2024</p><div><p class="timeline__what">Stages de développeuse web</p><p class="timeline__where">Meroje &amp; Co · réservation en ligne sous WordPress</p></div></li>
-          </ol>
-        </div>
-        <div>
-          <h3 class="cols__title reveal">Formation</h3>
-          <ol class="timeline">
-            <li class="reveal"><p class="timeline__date">2025 à 2027</p><div><p class="timeline__what">Mastère Développement, IA et Big Data</p><p class="timeline__where">IPSSI Lyon · titre de niveau 7 (Bac+5) inscrit au RNCP, «&nbsp;Expert en systèmes d'information sécurisés&nbsp;»</p></div></li>
-            <li class="reveal"><p class="timeline__date">2024 à 2025</p><div><p class="timeline__what">Bachelor Développement web</p><p class="timeline__where">Doranco</p></div></li>
-            <li class="reveal"><p class="timeline__date">2022 à 2024</p><div><p class="timeline__what">BTS SIO, option SLAM</p><p class="timeline__where">La Martinière Duchère, Lyon</p></div></li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="skills" id="competences">
-        <h3 class="cols__title reveal">Compétences</h3>
-        <dl class="skills__list">
-          <div class="reveal"><dt>Développement web</dt><dd>PHP, Laravel, JavaScript, TypeScript, HTML, CSS, React Native, Expo, WordPress</dd></div>
-          <div class="reveal"><dt>Data et IA</dt><dd>Python, pandas, scikit-learn, Spark, Delta Lake, FastAPI, Streamlit, LLM, RAG</dd></div>
-          <div class="reveal"><dt>Bases de données</dt><dd>PostgreSQL, MySQL, SQLite</dd></div>
-          <div class="reveal"><dt>Outils et méthodes</dt><dd>Git, GitHub, Docker, Figma, méthodes agiles</dd></div>
-          <div class="reveal"><dt>Visibilité en ligne</dt><dd>SEO, Google Ads, fiche Google, Search Console</dd></div>
-        </dl>
-      </div>
+  <section class="sec journey" id="parcours" aria-labelledby="t-parc">
+    <p class="eyebrow rv">Parcours</p>
+    <h2 class="display rv" id="t-parc" data-type>Près de trois ans en entreprise avant le diplôme.</h2>
+    <div class="cols wide">
+      <div><h3 class="small rv">Expériences</h3><ol class="timeline"><li class="tl-bar" aria-hidden="true"><i></i></li><li class="tl rv"><p class="y">2026 à 2027</p><div><p class="tl-w">Chargée de développement informatique et de digitalisation</p><p class="tl-o">Split Distribution, Saint-Priest · apprentissage</p></div></li><li class="tl rv"><p class="y">Depuis 2026</p><div><p class="tl-w">Développeuse web indépendante</p><p class="tl-o">Nakio · sites pour des artisans et des éleveurs</p></div></li><li class="tl rv"><p class="y">2024 à 2026</p><div><p class="tl-w">Développeuse web en alternance</p><p class="tl-o">REZA CONSEILS, groupe Infiny Environnement · CRM, outils métier, contrôle de dossiers par OCR</p></div></li><li class="tl rv"><p class="y">2023 et 2024</p><div><p class="tl-w">Stages de développeuse web</p><p class="tl-o">Meroje &amp; Co · réservation en ligne sous WordPress</p></div></li></ol></div>
+      <div><h3 class="small rv">Formation</h3><ol class="timeline"><li class="tl-bar" aria-hidden="true"><i></i></li><li class="tl rv"><p class="y">2025 à 2027</p><div><p class="tl-w">Mastère Développement, IA et Big Data</p><p class="tl-o">IPSSI Lyon · titre de niveau 7 (Bac+5) inscrit au RNCP, «&nbsp;Expert en systèmes d'information sécurisés&nbsp;»</p></div></li><li class="tl rv"><p class="y">2024 à 2025</p><div><p class="tl-w">Bachelor Développement web</p><p class="tl-o">Doranco</p></div></li><li class="tl rv"><p class="y">2022 à 2024</p><div><p class="tl-w">BTS SIO, option SLAM</p><p class="tl-o">La Martinière Duchère, Lyon</p></div></li></ol></div>
     </div>
   </section>
 
-  <section class="contact" id="contact" aria-labelledby="titre-contact">
-    <div class="wrap contact__in">
-      <p class="kicker reveal"><em>05</em> Contact</p>
-      <h2 id="titre-contact" class="contact__title reveal">Parlons de <em>novembre 2027</em>.</h2>
-      <p class="contact__lead reveal">Je cherche un CDI à Genève ou dans le canton de Vaud. Le plus simple est de m'écrire un e-mail.</p>
-      <div class="contact__mail reveal">
-        <a class="contact__address" href="mailto:berragrizlene04@gmail.com">berragrizlene04@gmail.com</a>
-        <button class="btn btn--light btn--small" type="button" data-copy="berragrizlene04@gmail.com">Copier l'adresse</button>
-      </div>
-      <div class="contact__links reveal">
-        <a class="btn btn--peach" href="assets/doc/CV_Rizlene_Berrag.pdf" download>Télécharger mon CV</a>
-        <a class="btn btn--light" href="https://github.com/RizleneBERRAG" target="_blank" rel="noopener">Mon GitHub</a>
-      </div>
+  <section class="sec skills" id="competences" aria-labelledby="t-comp">
+    <p class="eyebrow rv">Compétences</p>
+    <h2 class="display rv" id="t-comp" data-type>Mes outils.</h2>
+    <div class="plist">
+    <article class="pr rv" data-img="assets/img/galerie/t-climhero-s.webp"><span class="n">01</span><h3>Web et mobile</h3><p>PHP, Laravel, JavaScript, TypeScript, HTML, CSS, React Native, Expo, WordPress</p></article>
+    <article class="pr rv" data-img="assets/img/galerie/modeles-s.webp"><span class="n">02</span><h3>Data et IA</h3><p>Python, pandas, scikit-learn, Spark, Delta Lake, FastAPI, Streamlit, LLM, RAG</p></article>
+    <article class="pr rv" data-img="assets/img/galerie/rag-s.webp"><span class="n">03</span><h3>Bases de données</h3><p>PostgreSQL, MySQL, SQLite</p></article>
+    <article class="pr rv" data-img="assets/img/galerie/atelier-s.webp"><span class="n">04</span><h3>Outils</h3><p>Git, GitHub, Docker, Figma, méthodes agiles</p></article>
+    <article class="pr rv" data-img="assets/img/galerie/s-diamant-s.webp"><span class="n">05</span><h3>Visibilité</h3><p>SEO, Google Ads, fiche Google, Search Console</p></article>
     </div>
   </section>
 </main>
 
-<footer class="foot">
-  <p class="foot__name" aria-hidden="true">Rizlene <em>Berrag</em></p>
-  <div class="foot__row">
-    <p>Portfolio fait main, en HTML, CSS et JavaScript.</p>
-    <a href="#haut">Revenir en haut</a>
+<footer class="foot" id="contact">
+  <div class="foot-in">
+    <p class="eyebrow rv">Contact</p>
+    <h2 class="display rv" data-type>Parlons de novembre 2027.</h2>
+    <a class="foot-mail rv" href="mailto:berragrizlene04@gmail.com" data-cursor="Écrire">berragrizlene04@gmail.com</a>
+    <p class="foot-acts rv"><a class="btn" href="assets/doc/CV_Rizlene_Berrag.pdf" download>Télécharger mon CV</a><button class="btn line" type="button" data-copy="berragrizlene04@gmail.com">Copier l'adresse</button></p>
+    <p class="foot-line rv"><span>CDI, Genève et canton de Vaud</span><span>Lyon, <b data-clock>heure de Paris</b></span></p>
+  </div>
+  <div class="foot-bottom">
+    <span>Rizlene Berrag · Développeuse full-stack, data et IA</span>
+    <span><a href="https://github.com/RizleneBERRAG" target="_blank" rel="noopener">GitHub</a><a href="assets/doc/CV_Rizlene_Berrag.pdf" download>Mon CV</a><a href="#haut">Haut ↑</a></span>
   </div>
 </footer>
 
 <dialog class="viewer" aria-labelledby="viewer-name">
-  <div class="viewer__top">
-    <div>
-      <p class="meta" data-v-meta></p>
-      <h3 id="viewer-name" data-v-name></h3>
-    </div>
-    <div class="viewer__acts">
-      <a class="btn btn--line" data-v-url href="#" target="_blank" rel="noopener">Ouvrir le site</a>
-      <button class="viewer__close" type="button" data-v-close aria-label="Fermer">×</button>
+  <div class="viewer-top">
+    <div><p class="kind" data-v-meta></p><h3 id="viewer-name" data-v-name></h3></div>
+    <div class="viewer-acts">
+      <a class="btn line" data-v-url href="#" target="_blank" rel="noopener">Ouvrir le site</a>
+      <button class="viewer-close" type="button" data-v-close>Fermer ✕</button>
     </div>
   </div>
-  <div class="viewer__body">
-    <div class="viewer__desk" tabindex="0" aria-label="Page d'accueil sur ordinateur"><img data-v-page alt=""></div>
-    <div class="viewer__phone" tabindex="0" aria-label="Page d'accueil sur téléphone"><img data-v-mobile alt=""></div>
+  <div class="viewer-body">
+    <div class="viewer-desk" tabindex="0" aria-label="Page d'accueil sur ordinateur"><img data-v-page alt=""></div>
+    <div class="viewer-phone" tabindex="0" aria-label="Page d'accueil sur téléphone"><img data-v-mobile alt=""></div>
   </div>
 </dialog>
 
 <div class="cursor" aria-hidden="true"><span></span></div>
-
-
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/lenis.min.js?v=20261218" defer></script>
+<script src="assets/js/main.js?v=20261218" defer></script>
 </body>
 </html>

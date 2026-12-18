@@ -8,18 +8,19 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261218">
 <style>
-  .lost { min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 22px; text-align: center; padding: 40px 24px; }
-  .lost h1 { font-weight: 500; font-size: clamp(40px, 6vw, 80px); line-height: 1.02; letter-spacing: -.045em; }
-  .lost p { color: var(--ink-2); font-size: 18px; max-width: 44ch; }
+  .lost { min-height: 100vh; min-height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; padding: 40px 24px; }
+  .lost .display { margin-bottom: 24px; }
+  .lost p { max-width: 44ch; color: var(--ink-2); }
+  .lost .btn { margin-top: 38px; }
 </style>
 </head>
 <body>
 <main class="lost">
-  <p class="kicker"><em>404</em> Page introuvable</p>
-  <h1>Cette page <em>n'existe plus</em>.</h1>
+  <p class="eyebrow">Erreur 404</p>
+  <h1 class="display">Cette page n'existe plus.</h1>
   <p>Le portfolio a été refait en décembre 2026 et les anciennes pages de projets ont été regroupées sur l'accueil.</p>
   <a class="btn" href="/">Revenir à l'accueil</a>
 </main>
